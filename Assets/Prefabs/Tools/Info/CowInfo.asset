@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5645ec0b8102cfd4fa6bc00e61443a7d, type: 3}
+  m_Name: CowInfo
+  m_EditorClassIdentifier: 
+  displayName: Cow
+  category: 1
+  summary: Dairy cows give us milk to drink and to make butter, cheese, yogurt and
+    ice cream!
+  facts:
+  - Cows chew their cud! They bring food back up from their stomach to chew it a
+    second time.
+  - Cows have no top front teeth. They grab grass and tear it off with a sideways
+    tug of the head!
+  - Nearly 9 out of 10 dairy cows in the United States are Holsteins, the black-and-white
+    breed.
+  - A baby cow is called a calf. A young female that hasn't had a calf yet is called
+    a heifer.
+  - A dairy cow makes milk for about 10 months, then rests for about 2 months before
+    her next calf.
+  sources:
+  - Britannica for Students (Britannica Kids). Cattle. https://kids.britannica.com/students/article/cattle/273566
+  - Britannica for Students (Britannica Kids). Dairy industry. https://kids.britannica.com/students/article/dairy-industry/273899

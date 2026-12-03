@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5645ec0b8102cfd4fa6bc00e61443a7d, type: 3}
+  m_Name: ChickenInfo
+  m_EditorClassIdentifier: 
+  displayName: Chicken
+  category: 1
+  summary: Chickens are farm birds raised for eggs and meat. They come from the wild
+    red jungle fowl of India!
+  facts:
+  - There are more than 60 breeds of chickens!
+  - Chickens have a pecking order, a ranking that decides who gets to eat first!
+  - Fluffy chicks grow all their feathers in just 4 to 5 weeks!
+  - Free-range chickens can live 6 to 8 years.
+  sources:
+  - Encyclopaedia Britannica. Chicken. https://www.britannica.com/animal/chicken

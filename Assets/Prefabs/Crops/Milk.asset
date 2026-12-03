@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e196547546c6f424c8348bd1f3945667, type: 3}
+  m_Name: Milk
+  m_EditorClassIdentifier: 
+  cropName: Milk
+  daysToMature: 0
+  growthStagePrefabs: []
+  harvestYield: 1
+  sellPrice: 3
+  unit: gal
+  isMultiHarvest: 0
+  regrowDays: 2
+  maxHarvests: 1
+  regrowthYieldMultiplier: 0.5
+  fruitCountRange: {x: 0, y: 0}
+  icon: {fileID: 21300000, guid: 5ffa769e9a20ad940ba3ba60125c95e4, type: 3}
+  summary: Fresh milk from your cows! Dairy cows are usually milked twice a day,
+    in milking barns.
+  facts:
+  - An average American dairy cow gives about 7 to 8 gallons of milk a day. That's
+    about 3 to 4 gallons each milking!
+  - Cows can only make milk after they've had a calf.
+  - Black-and-white Holstein cows, like these, give more milk than any other breed!
+  - Fresh milk has to be cooled down within two hours so it doesn't spoil.
+  sources:
+  - Britannica for Students (Britannica Kids). Dairy industry. https://kids.britannica.com/students/article/dairy-industry/273899
+  - 'USDA Economic Research Service. Dairy situation at a glance (2024 milk per cow:
+    24,177 pounds). https://ers.usda.gov/sites/default/files/_laserfiche/DataFiles/48685/dairy-situation-glance.csv'
+  - Britannica for Students (Britannica Kids). Cattle. https://kids.britannica.com/students/article/cattle/273566
+  realGrowTime: 
+  realHarvestPattern: 

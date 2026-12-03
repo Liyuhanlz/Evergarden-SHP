@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5645ec0b8102cfd4fa6bc00e61443a7d, type: 3}
+  m_Name: GoatInfo
+  m_EditorClassIdentifier: 
+  displayName: Goat
+  category: 1
+  summary: Goats are amazing climbers with hollow horns! They first came from the
+    mountains of Europe, Asia and northern Africa.
+  facts:
+  - Goats are smart and social, and they like to live together in herds.
+  - Do goats eat tin cans? Nope! That's just a myth.
+  - Baby goats are called kids! A mom usually has one to three, and they can follow
+    her just a few hours after they're born.
+  - Goats can live to be about 15 years old.
+  sources:
+  - Britannica for Students (Britannica Kids). Goat. https://kids.britannica.com/students/article/goat/274580
